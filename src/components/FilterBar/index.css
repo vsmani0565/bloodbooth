@@ -1,0 +1,48 @@
+/* FilterBar styles */
+.filterbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 8px 0;
+  flex-wrap: wrap;
+}
+
+.filter-search {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  min-width: 220px;
+  flex: 1 1 220px;
+  box-sizing: border-box;
+}
+
+.filterbar select,
+.filterbar button {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+}
+
+.filterbar button {
+  background: #ef5350;
+  color: #fff;
+  border: none;
+}
+
+.filterbar button:hover {
+  background: #d32f2f;
+}
+
+/* Filter styles */
+.filter {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.filter select {
+  padding: 10px;
+  border-radius: 5px;
+}

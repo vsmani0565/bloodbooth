@@ -1,0 +1,41 @@
+/* simple styles for Interested page */
+.interested-page {
+  max-width: 640px;
+  margin: 28px auto;
+  padding: 18px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  box-sizing: border-box;
+}
+
+.interested-page h2 { text-align:center; margin-bottom:12px; color:#222; }
+
+.interested-form { display:flex; flex-direction:column; gap:10px; }
+
+.interested-form label { display:flex; flex-direction:column; font-size:0.95rem; color:#333; }
+
+.interested-form input,
+.interested-form textarea {
+  padding:10px;
+  border:1px solid #d0d4d9;
+  border-radius:8px;
+  background:#fafafa;
+  font-size:1rem;
+  outline:none;
+}
+
+.interested-form textarea { min-height:80px; resize:vertical; }
+
+.interested-form button {
+  align-self:center;
+  padding:10px 16px;
+  background:#d32f2f;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.interested-form button:hover { background:#b82828; }

@@ -1,0 +1,14 @@
+.home-container {
+  text-align: center;
+  padding: 60px;
+}
+
+.home-container h1 {
+  color: #c62828;
+  font-size: 40px;
+}
+
+.home-container p {
+  font-size: 18px;
+  color: #555;
+}
